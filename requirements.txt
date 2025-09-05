@@ -47,3 +47,7 @@ transformers==4.56.0
 triton==3.4.0
 typing_extensions==4.15.0
 urllib3==2.5.0
+streamit
+uvicorn
+fastapi
+python-multipart
